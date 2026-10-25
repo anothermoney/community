@@ -7,8 +7,8 @@ order: 4
 # Privacy & security
 
 another.money is built so that **your financial data stays yours**. The short
-version: it lives on your device, encrypted with your password, and nothing is
-uploaded just to use the app.
+version: it lives on your device, encrypted with your password when you set
+one, and nothing is uploaded just to use the app.
 
 ## Local-first
 
@@ -18,8 +18,13 @@ uploaded just to use the app.
 
 ## Encryption
 
-- Each book is **encrypted at rest** with a key derived from your password using
-  a strong, memory-hard key-derivation function (Argon2id).
+- A book protected by a password — the app asks for one when you create a
+  book — is **encrypted at rest** with a key stretched from that password by a
+  slow key-derivation function: SQLCipher (AES-256) on Android and iOS,
+  AES-GCM in the web app.
+- **Demo books, and any book created without a password, are not
+  encrypted.** They rely on your device's own security. You can add a password
+  at any time in the book's settings.
 - On supported devices you can unlock with **biometrics** (Face ID / fingerprint)
   instead of typing the password each time.
 - Because the key comes from your password, **we can't recover a lost password** —
@@ -30,7 +35,7 @@ uploaded just to use the app.
 If you turn on [collaboration](/collaboration):
 
 - Changes are encrypted on your device **before** they leave it, and only the
-  devices that hold the book password can decrypt them.
+  devices you added to the book can decrypt them.
 - The sync relay stores and forwards **ciphertext only** — it cannot read your
   accounts, balances, payees, or notes.
 
@@ -44,8 +49,8 @@ If you turn on [collaboration](/collaboration):
 
 - **Book file** — the main backup. **More → Backup & restore → Save book
   file…** exports your whole book as a single portable file that stays
-  **encrypted exactly like the book itself**: whoever holds the file still
-  needs your password. Store it anywhere you like and restore it on any
+  **encrypted exactly like the book itself**: for a password-protected book,
+  whoever holds the file still needs your password. Store it anywhere you like and restore it on any
   device with **Open book file…**.
 - **Plain-text export** — the same screen can also serialise everything to a
   human-readable snapshot. It is **not encrypted**: it's the one path that
