@@ -207,10 +207,9 @@ submit is turned into an issue in our issue tracker on GitHub. The tracker
 may be publicly visible, so don't include personal or financial details you
 wouldn't want others to read. The report includes what you type, and — to help us reproduce the problem — the app version
 and build, your platform, browser/device user-agent string, current theme and
-language, the database schema version, and a **sanitised** reference to the
-screen you were on (it deliberately excludes your account and record IDs). If
-you add your **email address**, it is included so we can follow up; leaving it
-out is fine. Bug reports are optional and only sent when you tap to send one.
+language, and a **sanitised** reference to the screen you were on (it
+deliberately excludes your account and record IDs). No e-mail address or
+other contact detail is included. Bug reports are optional and only sent when you tap to send one.
 GitHub processes this data as described in the
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -243,8 +242,8 @@ apps or websites.
 
 The basic app is **free**: one book on your device, backup and restore,
 imports, exports, reports and plans. **Premium** and **Team** are optional
-subscriptions. [While the beta lasts, every Premium feature is unlocked for
-free — delete this sentence when billing goes live.]
+subscriptions. While the beta lasts, every Premium feature is unlocked for
+free.
 
 - **On Android and iPhone**, you buy through **Google Play** or the **App
   Store**; they handle payment, and we never see or store your card details.
@@ -300,8 +299,8 @@ most cases you can exercise deletion directly, without needing to contact us.
 Depending on where you live, you may have rights over personal data we hold —
 such as to access, correct, or delete it, or to object to or restrict its
 processing. Given the app’s design, the only personal data that reaches us is
-the limited collaboration-relay metadata described above and any email you
-include in a bug report; we do not hold your financial records. To make a
+the limited collaboration-relay metadata, the update-check identifier and the
+crash reports you choose to send, all described above; we do not hold your financial records. To make a
 request, contact **[privacy@another.money](mailto:privacy@another.money)**. This policy and any such request are
 governed by the laws of **Switzerland**, in particular the Swiss Federal Act on Data Protection (FADP).
 
