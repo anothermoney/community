@@ -53,8 +53,12 @@ book is obfuscated, not encrypted, and the app says so where you make the choice
 
 ## What leaves your device
 
-**A local book: nothing.** There is no analytics, no telemetry and no tracking
-of what you do with your money.
+**A local book: none of its data.** There is no analytics, no telemetry and no
+tracking of what you do with your money. The only automatic request is the
+update check: the app asks for the latest version number (the Android and iOS
+apps with a random installation identifier for the update service), never
+anything from your books. The [privacy policy](/privacy-policy) has the
+details.
 
 **Crash reports** are off unless you turn them on, and even then the app asks
 you at the moment of the crash. A report waits on your device until you choose
