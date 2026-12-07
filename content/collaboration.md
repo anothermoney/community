@@ -17,14 +17,19 @@ read your accounts, amounts, or names.
 ## How it works
 
 1. **Invite.** On the device that owns the book, open **Set up collaboration**
-   and create an invite. You get a link/QR code to share with the other device.
-   The book password is shared separately — it's never in the link.
-2. **Join.** The other device opens the invite, enters the shared password, and
-   requests to join.
-3. **Approve.** The owner approves the request with one tap. You don't have to
-   be on the invite screen at the moment they join — the next time you open the
-   app you'll be prompted to approve any waiting requests.
-4. **Sync.** From then on, both devices sync automatically: changes flow through
+   and tap **Create invite**. You get a QR code and a link — both do the same
+   thing. An invite works for one hour and for one device.
+2. **Join.** The other device opens the link or scans the code, then chooses
+   **its own password** for the book on that device. Nobody has to share a
+   password, and nothing secret is in the invite.
+3. **Approve.** The owner's device asks whether to let the new device in. Check
+   that the code on the new device matches the one you see, then approve. You
+   don't have to wait on the invite screen: the request shows up the next time
+   you open the app.
+4. **Keep the app open for a minute.** After you approve, your device sends the
+   book on its next sync. Until then, the new device shows an empty book with a
+   note saying it is waiting.
+5. **Sync.** From then on, both devices sync on their own: changes go through
    the relay, encrypted, and merge on each device.
 
 ## Offline-friendly
@@ -36,9 +41,12 @@ later.
 
 ## Good to know
 
-- **Same password.** All devices on a shared book use the same book password —
-  it's what derives the encryption keys.
-- **Removing a device.** The owner can revoke a device; it loses access on its
-  next sync.
+- **Each device has its own password.** It only unlocks the book on that device.
+  A device gets access because the owner approved it, not because it knows a
+  password.
+- **Keep the recovery phrase safe.** The owner gets a 24-word recovery phrase.
+  If every device is lost, it brings the book back on a new one.
+- **Removing a device.** The owner can remove a device. The book then switches
+  to a new key that device never gets, so it can't read anything added after.
 - **It's still your data.** Even while shared, the book stays a local encrypted
   file on each device. Turning sync off leaves each device with its own copy.
