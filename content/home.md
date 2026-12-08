@@ -2,7 +2,7 @@
 title: another.money
 order: 1
 layout: home
-description: A quiet, precise personal-finance ledger that lives on your own device. Private by design, exact to the cent, yours alone — on the web today, iOS and Android soon.
+description: A quiet, precise personal-finance ledger that lives on your own device. Private by design, exact to the cent, yours alone — on the web and Android today, iPhone soon.
 ---
 
 ::: hero
@@ -12,9 +12,9 @@ No bank logins. No account to create. No one mining your spending. **another.mon
 :::
 
 ::: cta
-[Open the app →](https://app.another.money) [See how it works](/getting-started)
+[Open the app →](https://app.another.money) [Get it on Google Play](https://play.google.com/store/apps/details?id=money.another.app) [See how it works](/getting-started)
 
-*Free during alpha · runs in your browser · nothing to install*
+*Free during beta · in your browser or on Android*
 :::
 
 ::: shots
@@ -79,13 +79,10 @@ sample export and we'll look at adding it.
 :::
 
 ::: note
-⚠️ **An honest word about alpha.** We're still shaping the app, and the
-underlying data model can change between updates — a change like that may
-require resetting your book, **wiping everything in it**. Don't keep anything
-you can't afford to lose here yet, and **export a backup often** — one file,
-stored wherever you like. During alpha we can't promise every backup restores cleanly
-across a breaking change — we'd rather tell you that up front than pretend
-otherwise.
+⚠️ **An honest word about beta.** We're still shaping the app. Updates keep
+your data — the book format only ever grows, it is never reset — but this is
+still a beta, so **export a backup now and then**: one file, stored wherever
+you like. We'd rather tell you that up front than pretend otherwise.
 :::
 
 ::: closing
@@ -97,5 +94,5 @@ And don't take "local" on faith. Open the app on your phone or laptop, let it lo
 :::
 
 ::: cta
-[Open the app →](https://app.another.money) [Read the getting-started guide](/getting-started)
+[Open the app →](https://app.another.money) [Get it on Google Play](https://play.google.com/store/apps/details?id=money.another.app) [Read the getting-started guide](/getting-started)
 :::
