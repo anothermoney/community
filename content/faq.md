@@ -8,8 +8,8 @@ order: 6
 
 ### Is another.money free?
 
-The app is in alpha and free to try on the web. Core personal-finance use is the
-heart of the app; some advanced features (like multi-device collaboration) are
+The app is in beta and free to try, on the web and on Android. Core
+personal-finance use is the heart of the app; some advanced features (like multi-device collaboration) are
 premium. Pricing will be announced before general availability.
 
 ### Do I need an account to use it?
@@ -48,13 +48,17 @@ using the transaction's own date so historical figures stay accurate.
 
 ### Is there an iOS / Android app?
 
-The web app is live in alpha. Native iOS and Android builds are on the way.
+Android: yes —
+[get it on Google Play](https://play.google.com/store/apps/details?id=money.another.app).
+An iPhone app is on the way; until then the web app works on any phone or
+computer.
 
 ### My sync says it's connected but changes aren't showing up.
 
-Make sure both devices use the same book password and are online, and try
-**Sync now**. If it persists, please report it (below) with what you were doing
-on each device.
+Make sure both devices are online, and try **Sync now**. A device that just
+joined waits until the owner's device sends the book: open the app on the
+owner's device and keep it open for a minute. If it persists, please report
+it (below) with what you were doing on each device.
 
 ### How do I report a bug or suggest a feature?
 
