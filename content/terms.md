@@ -56,9 +56,10 @@ We grant you a personal, non-exclusive, non-transferable licence to use the
 app on devices you own or control, under these terms and the rules of the
 store you got it from.
 
-The app's **source code** may be published under its own licence (see the
-`LICENSE` file in the source repository). Where that licence gives you more
-rights over the code, it applies to the code. It does **not** cover the
+The app's **source code** is published under the **GNU Affero General Public
+License, version 3 or later** (AGPL-3.0-or-later), at
+<https://github.com/anothermoney/app>. Where that licence gives you more rights
+over the code, it applies to the code. It does **not** cover the
 **another.money name, logo and app icons**: you may not use them for a
 modified app or service, or in a way that suggests we made or endorse it.
 

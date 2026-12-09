@@ -68,5 +68,8 @@ specific reports help a lot.
 
 ### Is another.money open source?
 
-The community content (this site, guides, FAQ) is open for contributions. See the
-repository's `CONTRIBUTING` guide.
+Yes. The app's source code is public under the **AGPL-3.0-or-later** licence:
+<https://github.com/anothermoney/app>. You can read how your data is stored and
+encrypted, build the app yourself, and suggest changes. The community content
+(this site, guides, FAQ) is open for contributions too. See the repository's
+`CONTRIBUTING` guide.
